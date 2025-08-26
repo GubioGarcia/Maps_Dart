@@ -1,3 +1,5 @@
+import 'dart:io';
+
 void main() {
   Map<String, double> produtos = {
     "Lapis": 0.50,
@@ -9,5 +11,7 @@ void main() {
 
   double precoMedio = 0;
   produtos.forEach((chave, valor) => precoMedio += valor);
+
+  stdout.write("A média dos produtos é:");
   print(precoMedio / 5);
 }
